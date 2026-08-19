@@ -1,7 +1,7 @@
 <div align="center">
 
-# Side Quests
-*small projects, just for fun*
+# Birthday Website
+*Wish your friends with a website that brings back memories!*
 
 </div>
 
