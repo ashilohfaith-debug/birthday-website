@@ -1,24 +1,25 @@
 <div align="center">
 
-# Birthday Website
-*Wish your friends with a website that brings back memories!*
+# Birthday Scrapbook Template
+
+*Surprise your friend with the best,* <br/>
+*Let your cherished moments do the rest,* <br/>
+*Every page a memory shared,* <br/>
+*Showing just how much you cared.* <br/>
+
+<br/>
+
+Scan the QRL below, or click the link in the Description to view the full website.
+
+<img width="100" height="100" alt="Screenshot 2026-08-11 224643" src="https://github.com/user-attachments/assets/6e41e4ad-13ef-45b3-a0c7-99796851257e" />
 
 </div>
 
 <br/>
 
-A **personalised birthday website** made for a friend. 
-
-[Click](https://ashilohfaith-debug.github.io/shree-birthday/) to view, or scan the QRL below.
-
-<img width="100" height="100" alt="Screenshot 2026-08-11 224643" src="https://github.com/user-attachments/assets/6e41e4ad-13ef-45b3-a0c7-99796851257e" />
-
-
-# 🎂 Birthday Scrapbook Template
-
 A password-protected, interactive birthday website: a candy hunt, a little photo scrapbook, a wall of notes from friends, a cake you get to light and blow out — all in one page, no build tools required.
 
-Fork it, drop in your own photos and messages, and you've got a personal birthday site for someone in about ten minutes.
+Fork this repo, drop in your own photos and messages, make the name change, and you've got a personal birthday site for someone in about ten minutes.
 
 ## What's inside
 
@@ -30,10 +31,10 @@ birthday/
 ├── ICONIC/        ← put your own photos/videos here
 ├── HOMIES/        ← put your own photos/videos here
 ├── README.md
-└── index.html     ← everything else lives in this one file
+└── index.html     
 ```
 
-The five folders match the five tabs in the "photo wall" popup. You don't have to use all of them — an empty tab just shows a friendly "Add your memories here 💕" message instead of breaking.
+The five folders match the five tabs in the "photo wall" popup. You don't necessarily have to use all of them — and you can add your own ones too.
 
 ## How to fork it
 
