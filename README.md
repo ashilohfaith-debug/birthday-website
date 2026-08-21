@@ -43,6 +43,8 @@ The five folders match the five tabs in the "photo wall" popup. You don't necess
 3. Make your changes (see below).
 4. Deploy with GitHub Pages (see [Deploying](#deploying-with-github-pages)).
 
+<br/>
+
 ## Customizing
 
 Everything you're likely to want to change lives inside `index.html`. Search for `CUSTOMIZE YOUR` and you'll land on each section.
@@ -116,6 +118,10 @@ then visit `http://localhost:8000`.
 3. Under **Source**, choose the branch you want to deploy (usually `main`) and the root folder (`/`).
 4. Save. GitHub will give you a URL like `https://yourusername.github.io/your-repo-name/` — that's your live birthday site.
 
-## A note on the photo list
+### A note on the photo list
 
-Because GitHub Pages serves static files with no server-side code, the site can't ask "what's in the CUTE folder?" at runtime the way it could with a real backend. The `photos` array in `index.html` is the practical workaround: it's a plain list you maintain by hand, and it keeps the rest of the code (tabs, gallery, lightbox) completely untouched — you never need to edit any HTML or CSS to add a photo, only that one list.
+> Because GitHub Pages serves static files with no server-side code, the site can't ask "what's in the CUTE folder?" at runtime the way it could with a real backend. The `photos` array in `index.html` is the practical workaround: it's a plain list you maintain by hand, and it keeps the rest of the code (tabs, gallery, lightbox) completely untouched — you never need to edit any HTML or CSS to add a photo, only that one list.
+
+### A note on the password 
+
+> If you don't enter the password within a few seconds, a little hint popup will appear on its own with a "reveal password" option — so no one gets permanently locked out, but there's still a bit of suspense before it shows up.
