@@ -21,7 +21,9 @@ An interactive birthday website with a candy hunt, a collection of photos, a wal
 
 Fork this repo, drop in your own photos and messages, make the name change, and you've got a personal birthday site for someone in about ten minutes.
 
-## What's inside
+## How it should be
+
+Construct a repo structure as below:
 
 ```text
 birthday/
