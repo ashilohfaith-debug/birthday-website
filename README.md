@@ -17,7 +17,7 @@ Scan the QRL below, or click the link in the Description to view the full websit
 
 <br/>
 
-A password-protected, interactive birthday website: a candy hunt, a little photo scrapbook, a wall of notes from friends, a cake you get to light and blow out — all in one page, no build tools required.
+An interactive birthday website with a candy hunt, a collection of photos, a wall of notes from friends, a cake you get to light and blow out — all in one page, no build tools required.
 
 Fork this repo, drop in your own photos and messages, make the name change, and you've got a personal birthday site for someone in about ten minutes.
 
@@ -34,7 +34,7 @@ birthday/
 └── index.html     
 ```
 
-The five folders match the five tabs in the "photo wall" popup. You don't necessarily have to use all of them — and you can add your own ones too.
+The five folders match the five tabs in the 'photo wall' popup. You don't necessarily have to use all of them — and you can add your own ones too.
 
 ## How to fork it
 
