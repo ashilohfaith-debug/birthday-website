@@ -21,6 +21,8 @@ An interactive birthday website with a candy hunt, a collection of photos, a wal
 
 Fork this repo, drop in your own photos and messages, make the name change, and you've got a personal birthday site for someone in about ten minutes.
 
+<br/>
+
 ## How it should be
 
 Construct a repo structure as below:
@@ -37,6 +39,8 @@ birthday/
 ```
 
 The five folders match the five tabs in the 'photo wall' popup. You don't necessarily have to use all of them — and you can add your own ones too.
+
+<br/>
 
 ## How to fork it
 
@@ -87,7 +91,7 @@ const messages = [
 
 Replace the `name` and `message` values with real notes from friends. Add or remove entries freely — the UI code doesn't need to change either way.
 
-### 4. Change the password
+### 4. Change the password if you want
 
 Find the `CONFIG` object near the top of the `<script>` tag:
 
@@ -99,9 +103,11 @@ const CONFIG = {
 
 Change the string to whatever password you want the visitor to type in to unlock the page.
 
-### 5. (Optional) The candy hunt is set to 19
+### 5. The candy hunt is set to 19
 
 The candy hunt/cake reveal is themed around finding **19** candies (a nod to the original site's owner turning 19). If you want to match your friend's actual age, search `index.html` for the number `19` — it appears in a handful of spots: the candy counter, the cake hint text, the "19 candies, as you turned 19" reveal message, the candy-generation loop, and two photo captions ("19th birthday — a moment worth keeping"). This is optional; the site works fine left as-is too.
+
+<br/>
 
 ## Running it locally
 
@@ -113,12 +119,16 @@ python3 -m http.server 8000
 
 then visit `http://localhost:8000`.
 
+<br/>
+
 ## Deploying with GitHub Pages
 
 1. Push your fork (with your photos, name, and messages already customized) to GitHub.
 2. In your repository, go to **Settings → Pages**.
 3. Under **Source**, choose the branch you want to deploy (usually `main`) and the root folder (`/`).
 4. Save. GitHub will give you a URL like `https://yourusername.github.io/your-repo-name/` — that's your live birthday site.
+
+<br/>
 
 ### A note on the photo list
 
